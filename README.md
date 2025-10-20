@@ -35,7 +35,7 @@ faq-chatbot/
 
 1️ Clone the Repository
 
-git clone https://github.com/your-username/faq-chatbot.git
+git clone https://github.com/rohitrajan3000/AI-chatbott.git
 cd faq-chatbot
 
 
